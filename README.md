@@ -1,7 +1,7 @@
 # Coffee Sales Analytics & Visualization: Project Pitch
 
 **Course:** Data Analytic and Virtualization  
-**Author:** [Keo Sreyheng]  
+**Author:** Keo Sreyheng  
 **Dataset Source:** Coffee Sales Dataset on Kaggle (`Coffe_sales.csv`, ~3,530 transaction records)  
 **Timeline:** December 2026  
 
